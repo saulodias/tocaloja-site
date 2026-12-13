@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TocaLoja — Seu negócio na sua mão</title>
+  <meta name="description" content="Controle pedidos, preparo, estoque e caixa no Android, mesmo sem internet. Experimente o TocaLoja com uma demonstração interativa no navegador.">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="icon" href="logo.svg">
+  <link rel="preload" href="flex.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mobile.css">
+  <script defer src="icons.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#demo">Pular para a demonstração</a>
+  <header>
+    <div class="wrap top">
+      <a href="#inicio" class="brand"><img src="logo.svg" width="44" height="44" alt="">TocaLoja</a>
+      <nav id="nav" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Início</a>
+        <a href="#demo">Como funciona</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a href="#demo" class="btn dark">Testar agora</a>
+      <button id="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav" data-icon="Menu"></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="intro">
+      <div class="wrap stage">
+        <div class="copy">
+          <h1 id="intro">Seu negócio<br><span>na sua <em>mão.<svg viewBox="0 0 250 29" aria-hidden="true"><path d="M3 24C51 3 167-5 243 10Q251 13 246 17C173 10 87 14 7 29Q1 29 3 24Z"/></svg></em></span></h1>
+          <p>Controle pedidos, estoque e caixa direto do celular. Tudo em um só app, mesmo sem internet.</p>
+          <div class="actions">
+            <a href="#demo" class="btn primary"><i data-icon="Play"></i>Experimentar demo</a>
+            <a href="#recursos" class="btn secondary">Ver recursos</a>
+          </div>
+          <div class="platform">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="m8.3 6.2-2.6-4.5a.8.8 0 0 1 1.4-.8l2.7 4.6a16.3 16.3 0 0 1 12.4 0L24.9.9a.8.8 0 0 1 1.4.8l-2.6 4.5A15.6 15.6 0 0 1 32 19H0A15.6 15.6 0 0 1 8.3 6.2M8.7 14a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8m14.6 0a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8" fill-rule="evenodd"/></svg>Para Android
+            <b></b><i data-icon="WifiOff"></i>Funciona offline
+          </div>
+        </div>
+        <a href="#demo" class="visual" aria-label="Simular um atendimento no TocaLoja">
+          <div class="sun"></div>
+          <svg class="rays" viewBox="0 0 100 90" fill="none" aria-hidden="true"><path d="M17 55 Q25 31 29 8 M41 65 Q62 44 80 32 M57 82 L92 76" stroke="currentColor" stroke-width="8" stroke-linecap="round"/></svg>
+          <div class="hand">
+            <img class="photo" alt="" src="mao.webp" fetchpriority="high" width="1122" height="1402">
+            <div class="display" aria-hidden="true">
+              <div class="status">12:30 <span></span><i data-icon="Signal"></i><i data-icon="Wifi"></i><i data-icon="BatteryFull"></i></div>
+              <div class="apphead">Mesas <i data-icon="Settings"></i><i data-icon="Search"></i></div>
+              <div class="shop"><i data-icon="Store"></i>Café do Bairro</div>
+              <div class="filter"><b>Em aberto (4)</b>Encerradas hoje</div>
+              <div class="tables">
+                <div>Mesa <strong>01</strong><small>Em preparo</small>R$ 48,00</div>
+                <div>Mesa <strong>02</strong><small>Pronto</small>R$ 76,50</div>
+                <div>Mesa <strong>03</strong><small>Em atendimento</small>R$ 32,00</div>
+                <div>Mesa <strong>04</strong><small>Em preparo</small>R$ 54,00</div>
+                <div>Mesa <strong>05</strong><small>Livre</small></div>
+                <div>Mesa <strong>06</strong><small>Livre</small></div>
+              </div>
+              <div class="phonebar">
+                <span><i data-icon="Table2"></i>Mesas</span><span><i data-icon="ChefHat"></i>Preparo</span>
+                <span><i data-icon="Bike"></i>Delivery</span><span><i data-icon="Wallet"></i>Caixa</span><span><i data-icon="Ellipsis"></i>Mais</span>
+              </div>
+            </div>
+          </div>
+          <div class="notice ready" aria-hidden="true"><i data-icon="ChefHat"></i><div><strong>Pedido pronto</strong>Mesa 02</div></div>
+          <div class="notice paid" aria-hidden="true"><i data-icon="Check"></i><div><strong>Venda registrada</strong>R$ 86,00 no Pix</div></div>
+        </a>
+      </div>
+    </section>
+    <div class="strip"><div class="wrap" id="shortcuts"></div></div>
+    <section id="demo" class="wrap block">
+      <div class="guide">
+        <span class="kicker">Demo interativa</span>
+        <h2>Do pedido <br>ao caixa<span>.</span></h2>
+        <p>Você está no Café do Bairro. A mesa 05 acabou de chegar. Experimente um atendimento com dados de exemplo.</p>
+        <ol id="steps"></ol>
+      </div>
+      <div class="playground">
+        <div class="sim" id="sim" aria-label="Simulador de atendimento"></div>
+        <button class="reset" id="restart"><i data-icon="RotateCcw"></i>Recomeçar demo</button>
+      </div>
+      <span role="status" class="sr" id="feedback"></span>
+    </section>
+    <section id="recursos">
+      <div class="wrap block">
+        <span class="kicker">Recursos</span>
+        <h2>O dia a dia da sua loja<span>.</span></h2>
+        <div id="topics" aria-label="Escolha um recurso"></div>
+        <div id="detail"></div>
+      </div>
+    </section>
+    <section id="duvidas" class="wrap block">
+      <div><span class="kicker">Dúvidas frequentes</span><h2>Antes de <br>começar<span>.</span></h2></div>
+      <div class="questions">
+        <details><summary>Consigo atender sem internet?</summary><p>Sim. No próprio aparelho você pode lançar pedidos, registrar pagamentos e consultar o estoque offline. Consultas externas, como a busca de produtos ainda não cadastrados, podem exigir conexão.</p></details>
+        <details><summary>Preciso de um computador ou impressora?</summary><p>Um celular Android já permite começar. Você pode acompanhar o preparo na tela e usar uma impressora compatível se quiser trabalhar com pedidos em papel.</p></details>
+        <details><summary>O app recebe Pix e cartão?</summary><p>Você recebe pelo banco ou pela maquininha e registra o pagamento no TocaLoja. Dá para dividir a conta por pessoa ou por item e conferir os valores por forma de pagamento no caixa.</p></details>
+        <details><summary>Onde ficam os dados da loja?</summary><p>Os dados ficam no aparelho. Em “Backup e dados”, você pode salvar uma cópia, restaurá-la ou exportar planilhas em CSV. Guarde uma cópia fora do celular para poder recuperar os registros se perder o aparelho.</p></details>
+        <details><summary>Posso usar vários celulares juntos?</summary><p>A sincronização entre aparelhos ainda está em desenvolvimento. Hoje, concentre os registros da sua loja no mesmo celular ou tablet Android.</p></details>
+        <details><summary>Como posso experimentar?</summary><p>Use a <a href="#demo">demo interativa</a> nesta página, sem cadastro. Ela simula a operação com dados fictícios. O aplicativo Android está em desenvolvimento.</p></details>
+      </div>
+    </section>
+    <section class="last"><h2>Sua vez no balcão.</h2><a class="btn" href="#demo"><i data-icon="Play"></i>Experimentar demo</a></section>
+  </main>
+  <footer class="wrap"><a href="#inicio" class="brand"><img src="logo.svg" width="36" height="36" alt="">TocaLoja</a><a href="#demo">Como funciona</a><a href="#recursos">Recursos</a><a href="#duvidas">Dúvidas</a><a href="creditos.html">Créditos</a></footer>
+</body></html>
+

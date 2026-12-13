@@ -1,0 +1,104 @@
+@media(min-width:1550px){.visual{width:54%}}
+@media(max-width:1180px){
+  .wrap{width:89%}
+  .actions .btn{padding-inline:1.35em;font-size:1.02rem}
+  .stage{min-height:52vw}
+  .visual{width:54%}
+  .copy p{max-width:95%;font-size:1.13rem}
+  .copy{width:50%}
+  #demo,#duvidas{gap:5%}
+  #detail{padding:4%}
+}
+@media(max-width:980px){
+  .wrap{width:92%}
+  nav{font-size:.95rem;gap:1.3rem}
+  .brand{font-size:1.55rem}
+  .stage{min-height:55vw}
+  .visual{width:54%;right:-1%}
+  .copy p{font-size:1.065rem;margin:1.45em 0;max-width:21em}
+  .actions{gap:8px}
+  .actions .btn{padding-inline:1.12em;font-size:.95rem}
+  .platform{font-size:.91rem;margin-top:1.4rem}
+  h1{font-size:6.95vw}
+  #demo{grid-template-columns:39% 1fr;gap:4%}
+  .strip a{font-size:.95rem;gap:.45em}
+  #detail{gap:4%;grid-template-columns:1fr 50%}
+  #topics button{padding:.86em 1.05em;font-size:.93rem}
+  .sim,.sample{padding:1.15rem}
+}
+@media(max-width:780px){
+  .wrap{width:min(90%,560px)}
+  .top{height:76px;gap:1rem}
+  #menu{display:grid;place-items:center;width:36px;height:40px;font-size:1.25rem}
+  .dark{font-size:.9rem;margin-left:auto;padding:0 1.32em}
+  nav{display:none;position:absolute;top:96%;left:0;width:100%;background:var(--paper);padding:1rem 5% 1.5rem;box-shadow:0 15px 20px #28123e0d}
+  nav.open{display:grid;gap:.25rem}
+  nav a{display:block;padding:.8rem 0;font-size:1.05rem}
+  .stage{display:block}
+  .copy{width:100%;text-align:center;padding:clamp(36px,7vw,54px) 0 0}
+  h1{font-size:clamp(2.8rem,12.15vw,4.55rem)}
+  .copy p{max-width:23em;margin:1.47em auto 1.35em;font-size:clamp(1.04rem,4.3vw,1.17rem)}
+  .actions,.platform{justify-content:center}
+  .actions .btn{font-size:clamp(.92rem,3.85vw,1.05rem);height:3.45em;padding-inline:1.25em}
+  .platform{margin-top:1.3rem;font-size:.9rem}
+  .visual{position:relative;inset:auto;max-width:490px;width:98%;margin:1.9rem auto 0}
+  .notice{font-size:2.98cqw;padding:.7em .86em;border-radius:1em}
+  .paid{right:-3%}
+  .ready{left:-3%}
+  .strip .wrap{min-height:0;justify-content:center;gap:1.15rem 1.55rem;flex-wrap:wrap;padding-block:1.75rem}
+  .strip a{font-size:.925rem}
+  .strip b{display:none}
+  #demo,#duvidas,#detail{grid-template-columns:100%;gap:2rem}
+  .block{padding-block:4.2rem}
+  h2{font-size:clamp(2.45rem,9.1vw,3.6rem)}
+  h2 br{display:none}
+  h2 br+span:before{content:" "}
+  .kicker{font-size:.8rem;margin-bottom:.8rem}
+  p{font-size:1.06rem}
+  .guide p,#detail p{margin:1.05rem 0 1.5rem}
+  #steps{display:flex;gap:.4rem}
+  #steps li{border:0;display:none;padding:0;font-size:1.05rem}
+  #steps li[aria-current]{display:flex;gap:.6rem}
+  #steps li[aria-current]:before{content:counter(steps) " / 4";width:3.85rem;line-height:1.95rem;border-radius:25px}
+  #steps .done:last-child{display:flex}
+  .playground{padding:1rem  .85rem 1.3rem;gap:1.25rem;border-radius:26px}
+  .sim{min-height:400px}
+  .sim,.sample{border-radius:18px}
+  .sim header{font-size:1.35rem}
+  .row{gap:.5rem}
+  .row img{width:42px;height:46px}
+  .qty{gap:.16rem}
+  .qty button{width:34px;height:36px}
+  #detail{padding:1.75rem 1.1rem 1.25rem;gap:.4rem;border-radius:22px}
+  #topics{margin:1.65rem 0 1.25rem;gap:.34rem}
+  #topics button{padding:.8em 1em;font-size:.91rem}
+  #topics i{display:none}
+  summary{font-size:1.09rem}
+  .last{padding:4rem 5%}
+  footer{flex-wrap:wrap;gap:1.25rem}
+  footer .brand{width:100%}
+}
+@media(max-width:410px){
+  .wrap{width:91%}
+  .brand{font-size:1.38rem}
+  .top{gap:.48rem}
+  .top .btn{font-size:.85rem}
+  .actions .btn{padding:0 1.03em}
+  .row{font-size:.95rem}
+  .qty button{width:32px}
+  .sim,.sample{padding:1rem .8rem}
+  .sample .row>i{display:none}
+  .strip .wrap{gap:1rem}
+  .strip a{font-size:.89rem}
+  .strip i{font-size:1.16em}
+}
+@media(max-width:360px){
+  .row img{display:none}
+  .actions .btn{font-size:.875rem;padding-inline:.9em}
+  .platform{gap:6px;font-size:.84rem}
+  .tag{font-size:.8rem}
+}
+@media(prefers-reduced-motion:reduce){
+  :root{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
